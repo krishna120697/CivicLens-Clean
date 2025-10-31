@@ -1,0 +1,16 @@
+# Python venv and dependencies
+ai-service/venv/
+__pycache__/
+*.pyc
+
+# Node.js dependencies
+node_modules/
+
+# Build artifacts
+uploads/
+build/
+dist/
+
+# Environment files
+.env
+
